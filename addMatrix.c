@@ -21,7 +21,7 @@ int main()
     }
 
     //to print addition
-    printf("Addition of two pointer : \n");
+    printf("Addition of two matrix : \n");
     for (int i = 0; i < 2; i++)
     {
         for (int j = 0; j < 2; j++)
